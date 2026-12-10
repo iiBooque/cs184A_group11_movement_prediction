@@ -11,3 +11,4 @@
 - `src/models.py`: Trains and evaluates the classic machine learning baselines (RBF Support Vector Machine and 100-tree Random Forest) on the extracted features.
 - `src/cnn.py`: Applies Common Average Reference and Euclidean Alignment per subject and trains the 1D-CNN (`EEGNet1D`) model in PyTorch across 5-fold cross-validation.
 - `src/evaluation.py`: Computes out-of-fold accuracy, macro F1-score, and physical vs. imagined accuracy breakdowns, and generates the evaluation plots.
+- `project.ipynb`: Demonstration Jupyter Notebook showing sample inference and summary results.
